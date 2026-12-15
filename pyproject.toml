@@ -1,0 +1,4 @@
+[project]
+name = "vowul"
+version = "0.1.0"
+description = "vowul: compact log utility for jsonl tail (python)"
